@@ -1,0 +1,6 @@
+[project]
+name = "amazon-review-sentiment"
+version = "0.1.0"
+description = "A small sentiment classification pipeline for STAT GR5293"
+requires-python = ">=3.10"
+dependencies = ["scikit-learn>=1.4,<2"]
