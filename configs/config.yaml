@@ -1,0 +1,35 @@
+# Hyperparameters used in the recorded experiment.
+project:
+  name: amazon-review-sentiment
+  experiment_name: Amazon Reviews Sentiment
+  random_seed: 42
+data:
+  sample_fraction: 0.01
+  train_fraction: 0.8
+  validation_end_fraction: 0.9
+tfidf:
+  max_features: 50000
+  ngram_range: [1, 2]
+  min_df: 5
+  sublinear_tf: true
+  dtype: float32
+dummy:
+  strategy: most_frequent
+naive_bayes:
+  alpha: 0.1
+logistic_regression:
+  class_weight: balanced
+  solver: saga
+  max_iter: 200
+  tol: 0.001
+lightgbm:
+  n_estimators: 150
+  learning_rate: 0.1
+  num_leaves: 31
+  class_weight: balanced
+  n_jobs: 2
+  verbosity: -1
+svd:
+  n_components: 64
+learning_curve:
+  fractions: [0.1, 0.25, 0.5, 1.0]
